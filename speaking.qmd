@@ -14,7 +14,7 @@ include-after-body:
   <div>
   <p class="sp-kicker">Speaking</p>
   <h1>Talks on forecasting, AI, data and the future of energy markets</h1>
-  <p class="sp-lede">I speak to research communities, energy and trading companies, policy-makers and the wider public about how to make good decisions under uncertainty, and what that means for the energy transition. Talks draw on more than 20 years of research and on practice in industry, from award-winning forecasting at Molslinjen to energy trading at inCommodities.</p>
+  <p class="sp-lede">I speak to research communities, energy and trading companies, policy-makers and the wider public about how to make good decisions under uncertainty, and what that means for the energy transition. Talks draw on more than 20 years of research and on practice in industry, from award-winning forecasting at Molslinjen to energy trading at InCommodities.</p>
   <div class="sp-actions">
     <a class="btn-pp primary" href="mailto:p.pinson@imperial.ac.uk?subject=Speaking%20invitation&amp;body=Event%3A%20%0ADate%20and%20place%20(or%20online)%3A%20%0AAudience%20and%20size%3A%20%0AFormat%20and%20length%3A%20%0ATopic%20you%20have%20in%20mind%3A%20">Invite me to speak</a>
     <a class="btn-pp" href="#talks">See the talks</a>

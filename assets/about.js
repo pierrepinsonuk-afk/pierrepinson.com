@@ -21,7 +21,7 @@
     ["Industry and advisory", 2019, 2026.4, "Scientific Advisor and Angel Investor, Atmo", "AI-based weather forecasting, acquired by Vaisala."],
     ["Industry and advisory", 2022, null, "Chief Scientific Advisor, Halfspace", "Data and AI company in Copenhagen, acquired by Accenture in 2025, now part of Faculty."],
     ["Industry and advisory", 2025, null, "International Expert, Innovation Fund Denmark", "Assessing research and innovation proposals."],
-    ["Industry and advisory", 2026.75, null, "Principal, inCommodities", "Leading research and translation at an energy trading company in Aarhus."],
+    ["Industry and advisory", 2026.75, null, "Principal, InCommodities", "Leading research and translation at an energy trading company in Aarhus."],
     ["Editorial", 2010, 2019, "Editor, Wind Energy", ""],
     ["Editorial", 2011, 2016, "Editor, IEEE Transactions on Power Systems", "Also IEEE Power Engineering Letters."],
     ["Editorial", 2014, 2019, "Associate Editor, then Editor, IJF", "International Journal of Forecasting."],
