@@ -14,7 +14,7 @@ include-after-body:
 
 ```{=html}
 <section class="ab-hero">
-  <div class="ab-photo"><img src="images/portrait.jpg" alt="Portrait of Pierre Pinson"></div>
+  <div class="ab-photo pp-duo"><img src="images/portrait.jpg" alt="Portrait of Pierre Pinson"></div>
   <div class="ab-intro">
     <h1>Pierre Pinson</h1>
     <p class="ab-punch">I work with the mathematics of energy markets.</p>

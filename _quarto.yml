@@ -59,8 +59,8 @@ website:
 format:
   html:
     theme:
-      light: [cosmo, scss/common.scss, scss/light.scss]
       dark: [cosmo, scss/common.scss, scss/dark.scss]
+      light: [cosmo, scss/common.scss, scss/light.scss]
     toc: false
     smooth-scroll: true
     link-external-newwindow: true
@@ -71,28 +71,16 @@ format:
     include-in-header:
       - text: |
           <meta name="color-scheme" content="light dark">
-          <meta name="theme-color" media="(prefers-color-scheme: light)" content="#0000CD">
-          <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#03031A">
+          <meta name="theme-color" content="#16143A">
           <script>
-          /* Follow the device's light/dark setting until the visitor picks one with the toggle. */
+          /* Dark is the default for everyone; a visitor who picks light with the toggle keeps it. */
           (function () {
             try {
-              var mq = window.matchMedia("(prefers-color-scheme: dark)");
-              var manual = function () { return localStorage.getItem("pp-scheme-manual") === "1"; };
-              if (!manual()) localStorage.setItem("quarto-color-scheme", mq.matches ? "alternate" : "default");
+              if (localStorage.getItem("pp-scheme-manual") !== "1") localStorage.setItem("quarto-color-scheme", "alternate");
               document.addEventListener("DOMContentLoaded", function () {
                 document.querySelectorAll(".quarto-color-scheme-toggle").forEach(function (t) {
                   t.addEventListener("click", function () { localStorage.setItem("pp-scheme-manual", "1"); });
                 });
-                var onChange = function (e) {
-                  if (manual()) return;
-                  var isDark = document.body.classList.contains("quarto-dark");
-                  if (e.matches !== isDark && window.quartoToggleColorScheme) {
-                    window.quartoToggleColorScheme();
-                    localStorage.setItem("quarto-color-scheme", e.matches ? "alternate" : "default");
-                  }
-                };
-                if (mq.addEventListener) mq.addEventListener("change", onChange);
               });
             } catch (e) {}
           })();

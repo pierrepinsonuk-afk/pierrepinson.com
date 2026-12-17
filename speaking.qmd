@@ -25,7 +25,7 @@ include-after-body:
     <li><strong>English, French, Danish</strong></li>
   </ul>
   </div>
-  <figure class="sp-hero-photo"><img src="assets/img/speaking/isf2025-keynote.jpg" alt="Pierre Pinson giving his keynote on data sharing at the International Symposium on Forecasting 2025 in Beijing" width="1000" height="1251"><figcaption>Keynote at ISF 2025, Beijing</figcaption></figure>
+  <figure class="sp-hero-photo pp-duo"><img src="assets/img/speaking/isf2025-keynote.jpg" alt="Pierre Pinson giving his keynote on data sharing at the International Symposium on Forecasting 2025 in Beijing" width="1000" height="1251"><figcaption>Keynote at ISF 2025, Beijing</figcaption></figure>
   </div>
 </section>
 ```

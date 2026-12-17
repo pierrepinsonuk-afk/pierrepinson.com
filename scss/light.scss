@@ -1,20 +1,25 @@
 /*-- scss:defaults --*/
-// Palette from the presentation template: Imperial blue, periwinkle, mint, lavender panels on white
-$body-bg: #FFFFFF;
-$body-color: #0A0A2E;
-$link-color: #0000CD;
-$headings-color: #0000CD;
-$navbar-bg: #FFFFFF;
-$navbar-fg: #0A0A2E;
-$navbar-hl: #0000CD;
-$footer-bg: #FFFFFF;
-$footer-fg: #3E3E6B;
-$border-color: #D6D6F2;
-$text-muted: #3E3E6B;
+// Light companion: indigo accents on near-white, lime kept for highlights on the hero band
+$body-bg: #FAFAFF;
+$body-color: #16142F;
+$link-color: #4338CA;
+$headings-color: #2E2A9E;
+$navbar-bg: #FAFAFF;
+$navbar-fg: #16142F;
+$navbar-hl: #4338CA;
+$footer-bg: #FAFAFF;
+$footer-fg: #514E72;
+$border-color: #E1E0F4;
+$text-muted: #514E72;
+$code-color: #4338CA;
 /*-- scss:rules --*/
-:root { --pp-accent: #0000CD; --pp-on-accent: #FFFFFF; --pp-muted: #3E3E6B; --pp-rule: #D6D6F2;
-  --pp-surface: #F1F1FD; --pp-soft: #7B7BE6; --pp-mint: #B6F2D8; --pp-hero: #0000CD; }
-.navbar { background: rgba(255,255,255,.9) !important; }
-.quarto-title .subtitle, .ab-punch { color: #5A5AD6 !important; }
-.hl-card { background: #FFFFFF; border-color: #D6D6F2; }
-.hl-art { background: linear-gradient(160deg, #EDEDFD, #FFFFFF 75%); }
+:root { --pp-accent: #4338CA; --pp-on-accent: #FFFFFF; --pp-muted: #514E72; --pp-rule: #E1E0F4;
+  --pp-surface: #F2F1FD; --pp-soft: #9DB0F5; --pp-mint: #C6F432; --pp-hero: #231F68;
+  --pp-band-fg: #FFFFFF; --pp-band-accent: #C6F432; --pp-band-on: #0C0B22; --pp-band-muted: #C6C3F0; --pp-band-text: #E4E2FA; --pp-glow: 130,150,255; }
+.navbar { background: rgba(250,250,255,.9) !important; }
+.quarto-title .subtitle, .ab-punch { color: #514E72 !important; }
+.hl-card { background: linear-gradient(180deg, #FFFFFF, #F5F4FE); border-color: #E1E0F4; }
+.hl-card:hover { box-shadow: 0 14px 40px -18px #9DB0F5; }
+.hl-art { background: transparent; }
+.fan .band, .il-fill { fill: #5E8F00; }
+.hero .fan .band { fill: #8FB0FF; }
