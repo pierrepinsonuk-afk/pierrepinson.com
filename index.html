@@ -42,12 +42,10 @@ ul.task-list li input[type="checkbox"] {
 <link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
 <link href="site_libs/quarto-html/quarto-syntax-highlighting-20fc9822bcdcf8da166f19444734e5bc.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-text-highlighting-styles">
 <link href="site_libs/quarto-html/quarto-syntax-highlighting-dark-2e4daac90d0b4ba0c23d0a77811efccc.css" rel="stylesheet" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
-<link href="site_libs/quarto-html/quarto-syntax-highlighting-20fc9822bcdcf8da166f19444734e5bc.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-38bee1814488b2e25f5bb05fdfa2cf0b.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="site_libs/bootstrap/bootstrap-dark-aa06040964e5c5d0ea088206be1c6b03.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
-<link href="site_libs/bootstrap/bootstrap-38bee1814488b2e25f5bb05fdfa2cf0b.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-980fedf49efc2983d6da8188d029d02d.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-dark-51c22d18349ac06051acd7d2f07f50c7.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -135,28 +133,16 @@ ul.task-list li input[type="checkbox"] {
   </script>
 <style>html{ scroll-behavior: smooth; }</style>
 <meta name="color-scheme" content="light dark">
-<meta name="theme-color" media="(prefers-color-scheme: light)" content="#0000CD">
-<meta name="theme-color" media="(prefers-color-scheme: dark)" content="#03031A">
+<meta name="theme-color" content="#16143A">
 <script>
-/* Follow the device's light/dark setting until the visitor picks one with the toggle. */
+/* Dark is the default for everyone; a visitor who picks light with the toggle keeps it. */
 (function () {
   try {
-    var mq = window.matchMedia("(prefers-color-scheme: dark)");
-    var manual = function () { return localStorage.getItem("pp-scheme-manual") === "1"; };
-    if (!manual()) localStorage.setItem("quarto-color-scheme", mq.matches ? "alternate" : "default");
+    if (localStorage.getItem("pp-scheme-manual") !== "1") localStorage.setItem("quarto-color-scheme", "alternate");
     document.addEventListener("DOMContentLoaded", function () {
       document.querySelectorAll(".quarto-color-scheme-toggle").forEach(function (t) {
         t.addEventListener("click", function () { localStorage.setItem("pp-scheme-manual", "1"); });
       });
-      var onChange = function (e) {
-        if (manual()) return;
-        var isDark = document.body.classList.contains("quarto-dark");
-        if (e.matches !== isDark && window.quartoToggleColorScheme) {
-          window.quartoToggleColorScheme();
-          localStorage.setItem("quarto-color-scheme", e.matches ? "alternate" : "default");
-        }
-      };
-      if (mq.addEventListener) mq.addEventListener("change", onChange);
     });
   } catch (e) {}
 })();
@@ -215,7 +201,7 @@ window.Quarto = {
 <meta property="og:image:alt" content="Pierre Pinson giving the DTU Ørsted Lecture 2026">
 </head>
 
-<body class="nav-fixed home quarto-light"><script id="quarto-html-before-body" type="application/javascript">
+<body class="nav-fixed home quarto-dark"><script id="quarto-html-before-body" type="application/javascript">
     const toggleBodyColorMode = (bsSheetEl) => {
       const mode = bsSheetEl.getAttribute("data-mode");
       const bodyEl = window.document.querySelector("body");
@@ -357,10 +343,8 @@ window.Quarto = {
         changeGiscusTheme();
       }
     };
-    const authorPrefersDark = false;
+    const authorPrefersDark = true;
     const darkModeDefault = authorPrefersDark;
-      document.querySelector('link#quarto-text-highlighting-styles.quarto-color-scheme-extra').rel = 'disabled-stylesheet';
-      document.querySelector('link#quarto-bootstrap.quarto-color-scheme-extra').rel = 'disabled-stylesheet';
     let localAlternateSentinel = darkModeDefault ? 'alternate' : 'default';
     // Dark / light mode switch
     window.quartoToggleColorScheme = () => {
@@ -540,7 +524,7 @@ window.Quarto = {
       <a class="btn-pp" href="https://www.youtube.com/watch?v=tOe7jf_pcB8">Watch the Ørsted Lecture</a>
     </div>
   </div>
-  <figure class="sp-teaser-photo figure"><img src="assets/img/speaking/orsted-2026.jpg" alt="Pierre Pinson giving the DTU Ørsted Lecture 2026" loading="lazy" width="1100" height="825" class="figure-img"><figcaption>DTU Ørsted Lecture 2026: "Can we predict the future of forecasting?"</figcaption></figure>
+  <figure class="sp-teaser-photo pp-duo figure"><img src="assets/img/speaking/orsted-2026.jpg" alt="Pierre Pinson giving the DTU Ørsted Lecture 2026" loading="lazy" width="1100" height="825" class="figure-img"><figcaption>DTU Ørsted Lecture 2026: "Can we predict the future of forecasting?"</figcaption></figure>
 </section>
 <div class="home-cols">
 <section id="recent-publications" class="level2">
