@@ -10,7 +10,7 @@
     ["Academia", 2008, 2013, "Associate Professor, DTU", "Department of Applied Mathematics and Computer Science."],
     ["Academia", 2013, 2020.9, "Professor of Energy Analytics and Markets, DTU", "Department of Electrical Engineering."],
     ["Academia", 2021, 2022.6, "Professor of Operations Research, DTU", "Department of Technology, Management and Economics."],
-    ["Academia", 2022.6, null, "Professor, Imperial College London", "Dyson School of Design Engineering."],
+    ["Academia", 2022.6, null, "(visiting) Professor, Imperial College London", "Dyson School of Design Engineering."],
     ["Academia", 2022.6, null, "Affiliated Professor, DTU", "Operations Research and Analytics, Department of Technology, Management and Economics."],
     ["Academia", 2023, null, "Associated Research Fellow, CoRE, Aarhus University", ""],
     ["Academia", 2009.2, 2009.2, "Visiting Researcher, University of Oxford", "Mathematical Institute."],
