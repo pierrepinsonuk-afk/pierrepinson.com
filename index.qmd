@@ -26,7 +26,7 @@ listing:
 <section class="hero">
   <div>
     <h1 class="flow"><span>Uncertainty</span><span class="arrow" aria-hidden="true">→</span><span class="sr-only"> to </span><span>Forecasting</span><span class="arrow" aria-hidden="true">→</span><span class="sr-only"> to </span><span>Decision</span></h1>
-    <p class="roles"><strong>Principal</strong> at <a href="https://incommodities.com/">InCommodities</a> and <strong>Professor</strong> at Imperial College London, Dyson School of Design Engineering</p>
+    <p class="roles"><strong>Principal</strong> at <a href="https://incommodities.com/">InCommodities</a> and <strong>(visiting) Professor</strong> at Imperial College London, Dyson School of Design Engineering</p>
     <p class="lede">I work on probabilistic forecasting, forecast verification and electricity markets, combining statistics and operations research to get the most value out of data.</p>
     <div class="actions">
       <a class="btn-pp primary" href="publications.html">Read the publications</a>

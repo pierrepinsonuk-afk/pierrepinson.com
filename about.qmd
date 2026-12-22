@@ -29,7 +29,7 @@ include-after-body:
 
 <section class="ab-now" aria-label="Current roles">
   <a class="ab-role" href="https://incommodities.com/"><span class="ab-org">InCommodities</span><span class="ab-what">Principal, leading research and translation</span></a>
-  <a class="ab-role" href="https://www.imperial.ac.uk/design-engineering/"><span class="ab-org">Imperial College London</span><span class="ab-what">Professor, Dyson School of Design Engineering</span></a>
+  <a class="ab-role" href="https://www.imperial.ac.uk/design-engineering/"><span class="ab-org">Imperial College London</span><span class="ab-what">(visiting) Professor, Dyson School of Design Engineering</span></a>
   <div class="ab-role"><span class="ab-org">Halfspace</span><span class="ab-what">Chief Scientific Advisor</span></div>
   <a class="ab-role" href="ijf.html"><span class="ab-org">Int. Journal of Forecasting</span><span class="ab-what">Editor-in-Chief, 2019 – 2026</span></a>
 </section>
@@ -73,7 +73,7 @@ I care about teaching as much as research. I have taught in French, English and 
 
 ::: {.timeline}
 - [2026 –]{.when} Principal, InCommodities (Aarhus, Denmark)
-- [2022 –]{.when} Professor, Imperial College London, Dyson School of Design Engineering
+- [2022 –]{.when} (visiting) Professor, Imperial College London, Dyson School of Design Engineering
 - [2022 –]{.when} Chief Scientific Advisor, Halfspace (Copenhagen; acquired by Accenture, now part of Faculty)
 - [2022 –]{.when} Affiliated Professor of Operations Research and Analytics, Technical University of Denmark, Department of Technology, Management and Economics
 - [2023 –]{.when} Associated Research Fellow, CoRE, Aarhus University

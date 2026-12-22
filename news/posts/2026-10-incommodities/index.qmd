@@ -1,7 +1,7 @@
 ---
 title: "Joining InCommodities as Principal"
 date: 2026-10-01
-description: "A new role in Aarhus, alongside my professorship at Imperial College London."
+description: "A new role in Aarhus, alongside my (visiting) professorship at Imperial College London."
 ---
 
-As of 1 October 2026, I have joined [InCommodities](https://incommodities.com/) as Principal, while continuing as Professor at Imperial College London, Dyson School of Design Engineering.
+As of 1 October 2026, I have joined [InCommodities](https://incommodities.com/) as Principal, while continuing as (visiting) Professor at Imperial College London, Dyson School of Design Engineering.
