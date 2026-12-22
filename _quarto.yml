@@ -45,7 +45,7 @@ website:
         text: News
     right:
       - text: CV
-        href: /files/ppinsoncv.pdf
+        href: /files/ppinsoncv.pdf?v=2027-01
       - icon: mortarboard
         href: https://scholar.google.com/citations?user=V3DJKFkAAAAJ&hl=en
         aria-label: Google Scholar

@@ -20,7 +20,7 @@ include-after-body:
     <p class="ab-punch">I work with the mathematics of energy markets.</p>
     <div class="ab-links">
       <a class="btn-pp primary" href="mailto:p.pinson@imperial.ac.uk">Email</a>
-      <a class="btn-pp" href="/files/ppinsoncv.pdf?v=2026-11">CV (PDF)</a>
+      <a class="btn-pp" href="/files/ppinsoncv.pdf?v=2027-01">CV (PDF)</a>
       <a class="btn-pp" href="https://scholar.google.com/citations?user=V3DJKFkAAAAJ&amp;hl=en">Google Scholar</a>
       <a class="btn-pp" href="https://www.linkedin.com/in/pierrepinson">LinkedIn</a>
     </div>
@@ -30,8 +30,8 @@ include-after-body:
 <section class="ab-now" aria-label="Current roles">
   <a class="ab-role" href="https://incommodities.com/"><span class="ab-org">InCommodities</span><span class="ab-what">Principal, leading research and translation</span></a>
   <a class="ab-role" href="https://www.imperial.ac.uk/design-engineering/"><span class="ab-org">Imperial College London</span><span class="ab-what">(visiting) Professor, Dyson School of Design Engineering</span></a>
-  <div class="ab-role"><span class="ab-org">Halfspace</span><span class="ab-what">Chief Scientific Advisor</span></div>
-  <a class="ab-role" href="ijf.html"><span class="ab-org">Int. Journal of Forecasting</span><span class="ab-what">Editor-in-Chief, 2019 – 2026</span></a>
+  <a class="ab-role" href="https://www.dtu.dk/"><span class="ab-org">Technical University of Denmark</span><span class="ab-what">Affiliated/Adjunct Professor of Operations Research</span></a>
+  <a class="ab-role" href="https://projects.au.dk/core"><span class="ab-org">CoRE, Aarhus University</span><span class="ab-what">International Research Fellow</span></a>
 </section>
 ```
 
@@ -59,7 +59,7 @@ I care about teaching as much as research. I have taught in French, English and 
   <h2>Career at a glance</h2>
   <p class="ab-hint">Hover or tap a bar or a milestone for details.</p>
   <div id="ab-timeline" class="widget">
-    <div class="w-scroll"><svg viewBox="0 0 900 360" role="img" aria-label="Career timeline from 2002 to 2026, in four lanes: academia, industry and advisory, editorial, and recognition."></svg></div>
+    <div class="w-scroll"><svg viewBox="0 0 900 360" role="img" aria-label="Career timeline from 2002 to 2027, in four lanes: academia, industry and advisory, editorial, and recognition."></svg></div>
     <div class="ab-detail" aria-live="polite"><span class="ab-d-when"></span><strong class="ab-d-title"></strong><span class="ab-d-text"></span></div>
   </div>
 </section>
@@ -72,12 +72,13 @@ I care about teaching as much as research. I have taught in French, English and 
 ### Positions
 
 ::: {.timeline}
-- [2026 –]{.when} Principal, InCommodities (Aarhus, Denmark)
-- [2022 –]{.when} (visiting) Professor, Imperial College London, Dyson School of Design Engineering
-- [2022 –]{.when} Chief Scientific Advisor, Halfspace (Copenhagen; acquired by Accenture, now part of Faculty)
-- [2022 –]{.when} Affiliated Professor of Operations Research and Analytics, Technical University of Denmark, Department of Technology, Management and Economics
-- [2023 –]{.when} Associated Research Fellow, CoRE, Aarhus University
-- [2025 –]{.when} International Expert, Innovation Fund Denmark
+- [Oct 2026 –]{.when} Principal, InCommodities (Aarhus, Denmark)
+- [2027 –]{.when} (visiting) Professor, Imperial College London, Dyson School of Design Engineering
+- [2022 – 2026]{.when} Professor, Imperial College London, Dyson School of Design Engineering
+- [2022 – 2026]{.when} Chief Scientist, Halfspace (Copenhagen), data, AI and analytics company (acquired by Accenture, now part of Faculty)
+- [2022 –]{.when} Affiliated/Adjunct Professor of Operations Research, Technical University of Denmark
+- [2023 –]{.when} International Research Fellow, CoRE, Aarhus University
+- [2025 – 2026]{.when} International Expert, Innovation Fund Denmark
 - [2019 – 2026]{.when} Scientific Advisor and Angel Investor, Atmo (acquired by Vaisala)
 - [2021 – 2022]{.when} Professor of Operations Research, Technical University of Denmark
 - [2013 – 2020]{.when} Professor of Energy Analytics and Markets, Technical University of Denmark
@@ -90,7 +91,7 @@ I care about teaching as much as research. I have taught in French, English and 
 
 ::: {.timeline}
 - [2019 – 2026]{.when} Editor-in-Chief, International Journal of Forecasting
-- [2019 –]{.when} Director, International Institute of Forecasters
+- [2019 – 2026]{.when} Director, International Institute of Forecasters
 - [2021 – 2026]{.when} Associate Editor, OR Spectrum
 - [2022 – 2024]{.when} Associate Editor, Scientific Data (Nature)
 - [2014 – 2019]{.when} Associate Editor, then Editor, International Journal of Forecasting
@@ -109,17 +110,18 @@ I care about teaching as much as research. I have taught in French, English and 
 - [2020]{.when} IEEE Fellow
 - [2019]{.when} Simons Fellow, Isaac Newton Institute for Mathematical Sciences, Cambridge
 - [2018]{.when} IDA Elektropris
-- [2017]{.when} Emerald Citation of Excellence
+- [2017]{.when} Emerald Citation of Excellence, for a highly cited paper in Business and Economics
+- [2014]{.when} ERC Consolidator Grant proposal graded A (ranked highly, though not funded)
 :::
 
 ### Visits
 
 ::: {.timeline}
 - [2019]{.when} Simons Fellow, Isaac Newton Institute for Mathematical Sciences, Cambridge (3 months)
-- [2016]{.when} Visiting Professor, École Normale Supérieure de Rennes
+- [2016]{.when} Visiting Professor, École Normale Supérieure de Rennes (1 week)
 - [2010 – 2011]{.when} Scientist, European Centre for Medium-Range Weather Forecasts (Reading, UK)
-- [2009]{.when} Visiting Researcher, University of Washington, Department of Statistics
-- [2009]{.when} Visiting Researcher, University of Oxford, Mathematical Institute
+- [2009]{.when} Visiting Researcher, University of Washington, Department of Statistics (2 months)
+- [2009]{.when} Visiting Researcher, University of Oxford, Mathematical Institute (1 month)
 :::
 
 ### Education
