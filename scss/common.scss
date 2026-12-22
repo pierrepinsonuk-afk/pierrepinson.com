@@ -595,3 +595,21 @@ main { overflow-wrap: break-word; }
   .ab-photo.pp-duo img { width: 100%; height: auto; }
   .ab-org { overflow-wrap: normal; font-size: .95rem; }
 }
+
+/* ---- Refinement pass: quieter bands and cleaner photo frames ---- */
+.hero h1, .band h1, .band h2 { color: var(--pp-band-fg) !important; font-weight: 600; letter-spacing: -0.02em; }
+.hero h1.flow .arrow { color: var(--pp-band-accent); font-weight: 300; }
+.sp-kicker { letter-spacing: .14em; font-weight: 500; }
+.band::before { opacity: .55; }
+.btn-pp { border-radius: 999px; font-weight: 500; letter-spacing: .01em; }
+.band .btn-pp.primary, .hero .btn-pp.primary { background: var(--pp-band-accent); border-color: var(--pp-band-accent); color: var(--pp-band-on); }
+.band .btn-pp:not(.primary), .hero .btn-pp:not(.primary) { border-color: rgba(244,242,236,.35); }
+/* Photos: same colour tone, but a simple frame — gentle corners, hairline edge, soft depth, no offset outline */
+.pp-duo::after { display: none !important; }
+.pp-duo::before, .pp-duo > img, .ab-photo.pp-duo::before, .ab-photo.pp-duo img { border-radius: 6px; }
+.pp-duo > img { box-shadow: 0 0 0 1px rgba(255,255,255,.08), 0 30px 60px -30px rgba(0,0,0,.65) !important; }
+.pp-duo figcaption { margin-top: .9rem !important; font-size: .78rem; letter-spacing: .06em; text-transform: uppercase; opacity: .8; }
+.pp-duo:hover::after { transform: none; }
+/* Brighter photos: lift shadows and mid-tones so faces read clearly */
+.pp-duo > img, .ab-photo.pp-duo img { filter: grayscale(1) contrast(1.02) brightness(1.22); }
+@media (hover: none) { .pp-duo:hover > img { filter: grayscale(1) contrast(1.02) brightness(1.22); mix-blend-mode: multiply; } }
